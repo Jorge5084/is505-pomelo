@@ -1,7 +1,9 @@
 // Solo la versión que superó la integración continua en main puede pasar a producción.
 import {setTimeout as wait} from 'node:timers/promises'
 const {VERCEL_GIT_COMMIT_SHA:sha,VERCEL_ENV:env} = process.env
-const repo='israelgo93/is505-pomelo'
+const owner=process.env.VERCEL_GIT_REPO_OWNER
+const slug=process.env.VERCEL_GIT_REPO_SLUG
+const repo=owner && slug ? owner+'/'+slug : 'israelgo93/is505-pomelo'
 if (env==='production') {
   if(!/^[a-f0-9]{40}$/.test(sha||'')) throw new Error('Producción necesita una revisión de Git verificable.')
   const endpoint='https://api.github.com/repos/'+repo+'/actions/workflows/ci.yml/runs?event=push&head_sha='+sha+'&per_page=1'

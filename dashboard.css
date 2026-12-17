@@ -26,6 +26,7 @@ nav a:hover { color:var(--lime) }
 nav .brand { font-size:25px; color:#fff; font-weight:700; letter-spacing:-1.1px; margin-right:18px; gap:9px }
 nav .timer { margin-left:auto; border:1px solid #578173; padding:9px 15px; border-radius:24px; gap:8px; color:#ecffd6 }
 nav .timer:hover { background:#2e564c }
+.devops-badge { border:1px solid #8fcf70; color:#d9f7bd; padding:5px 10px; border-radius:999px; font-size:11px; font-weight:700; letter-spacing:.04em; text-transform:uppercase }
 main { padding:36px 0 24px }
 .heading,.line { justify-content:space-between }
 .heading { margin-bottom:26px; flex-wrap:wrap }
@@ -105,6 +106,7 @@ input[type=color] { padding:3px }
   nav { gap:8px 24px; flex-wrap:wrap; padding:14px 0 }
   nav .brand { font-size:21px; margin-right:0 }
   nav .timer { order:1; padding:8px 10px; font-size:13px }
+  nav .devops-badge { order:1 }
   nav a:not(.brand,.timer) { order:2 }
   nav a[href="#proyectos"] { width:55%; text-align:right; justify-content:end }
   main { padding-top:22px }
